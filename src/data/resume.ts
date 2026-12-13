@@ -81,13 +81,6 @@ export const resume = {
             "Every validation rule lives in YAML, so a new check needs no code. Files are checked before ingestion for schema, counts, checksums, nulls and duplicates; loaded tables are checked with SQL and reconciled against the source. Any failure is logged to Splunk, emailed, and stops the pipeline.",
           tags: ["Python", "pandas", "SQLAlchemy", "YAML", "Splunk"],
         },
-        {
-          name: "AutoSys Monitor",
-          context: "Side project",
-          description:
-            "A live dashboard for CA AutoSys batch jobs. A FastAPI service polls every 15 to 30 seconds, keeps run history, predicts finish times from p50/p90 baselines and streams updates to a React app. Alerts go to Slack, Teams or email, and Claude explains why a job failed, with an offline rule engine as fallback.",
-          tags: ["FastAPI", "SQLAlchemy", "React", "SSE", "Claude API"],
-        },
       ],
     },
     {
@@ -143,6 +136,13 @@ export const resume = {
             "Website for a custom-synthesis chemistry company: products, services and quality pages, with SEO metadata, sitemap and social preview images.",
           tags: ["Next.js", "Tailwind CSS"],
           url: "https://sri-anagha-bio.vercel.app",
+        },
+        {
+          name: "AutoSys Monitor",
+          context: "Batch-job monitoring dashboard",
+          description:
+            "A live dashboard for AutoSys batch jobs. A FastAPI service polls every 15 to 30 seconds, keeps run history, predicts finish times from p50/p90 baselines and streams updates to a React app. Alerts go to Slack, Teams or email, and Claude explains why a job failed, with an offline rule engine as fallback.",
+          tags: ["FastAPI", "SQLAlchemy", "React", "SSE", "Claude API"],
         },
         {
           name: "Inteligent-Trader",
