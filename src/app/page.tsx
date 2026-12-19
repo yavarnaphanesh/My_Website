@@ -1,20 +1,25 @@
 import { Nav } from "@/components/Nav";
 import { Hero } from "@/components/Hero";
-import { About, Education, Experience, Projects, Skills } from "@/components/Sections";
+import { Rooms } from "@/components/Rooms";
+import { Story } from "@/components/Story";
+import { Toolbox } from "@/components/Toolbox";
 import { Contact } from "@/components/Contact";
-import { resume } from "@/data/resume";
 
 export default function Home() {
   return (
     <>
-      <Nav name={resume.name} />
+      <a
+        href="#rooms"
+        className="sr-only z-[60] rounded bg-ink px-4 py-2 text-paper night:bg-brass-light night:text-ink focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
+      >
+        Skip to work
+      </a>
+      <Nav />
       <main>
         <Hero />
-        <About />
-        <Experience />
-        <Skills />
-        <Projects />
-        <Education />
+        <Rooms />
+        <Story />
+        <Toolbox />
         <Contact />
       </main>
     </>
